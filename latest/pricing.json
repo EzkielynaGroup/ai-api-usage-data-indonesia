@@ -600,9 +600,9 @@
     "openai-response"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.192611,
-   "output_usd_per_1m": 0.577834,
-   "cached_input_usd_per_1m": 0.0064205
+   "input_usd_per_1m": 0.391341,
+   "output_usd_per_1m": 1.17402,
+   "cached_input_usd_per_1m": 0.0130449
   },
   {
    "id": "deepseek-v4.1-flash",
