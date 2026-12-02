@@ -9,7 +9,11 @@
    "multiplier": 1.0
   },
   "free": {
-   "label": "Hemat 1x (hy3, hy4-preview, hy4-preview-f, edge-tts)",
+   "label": "Ringan 1x (hy3, hy4-preview, hy4-preview-f, edge-tts)",
+   "multiplier": 1.0
+  },
+  "hemat": {
+   "label": "Hemat 1x · harga termurah · Claude Opus/Sonnet/Haiku, GPT 6.x/Luna, Grok, Gemini Flash Lite · jalur alternatif (Claude bukan jalur resmi; kualitas penuh: pilih Premium)",
    "multiplier": 1.0
   },
   "media": {
@@ -23,6 +27,10 @@
   "pro": {
    "label": "Pro 3x (Claude & GPT jalur cadangan — dipakai saat jalur utama penuh)",
    "multiplier": 3.0
+  },
+  "uncensored": {
+   "label": "Uncensored 1x · model tanpa sensor / abliterated (DeepSeek, GLM, Kimi, Qwen, Gemma, Venice) · ⚠️ Risiko penggunaan & isi jawaban sepenuhnya tanggung jawab pengguna.",
+   "multiplier": 1.0
   }
  },
  "models": [
@@ -191,9 +199,9 @@
     "openai-response"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.7215,
-   "output_usd_per_1m": 3.6075,
-   "cached_input_usd_per_1m": 0.07215
+   "input_usd_per_1m": 3.47556,
+   "output_usd_per_1m": 17.3778,
+   "cached_input_usd_per_1m": 0.347556
   },
   {
    "id": "claude-fable-5.1",
@@ -210,34 +218,36 @@
     "openai-response"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.91125,
-   "output_usd_per_1m": 4.55625,
-   "cached_input_usd_per_1m": 0.227813
+   "input_usd_per_1m": 3.47556,
+   "output_usd_per_1m": 17.3778,
+   "cached_input_usd_per_1m": 0.227812
   },
   {
    "id": "claude-fable-5.2",
    "vendor": "Anthropic",
    "key_groups": [
+    "hemat",
     "premium",
     "pro"
    ],
-   "multiplier": 1.5,
+   "multiplier": 1.0,
    "tags": null,
    "endpoints": [
     "openai"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 6.516,
-   "output_usd_per_1m": 32.58,
-   "cached_input_usd_per_1m": 0.6516
+   "input_usd_per_1m": 4.344,
+   "output_usd_per_1m": 21.72,
+   "cached_input_usd_per_1m": 0.4344
   },
   {
    "id": "claude-haiku-4.5",
    "vendor": "Anthropic",
    "key_groups": [
+    "hemat",
     "premium"
    ],
-   "multiplier": 1.5,
+   "multiplier": 1.0,
    "tags": "Vision",
    "endpoints": [
     "anthropic",
@@ -246,33 +256,35 @@
     "openai-response"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.091122,
-   "output_usd_per_1m": 0.45561,
-   "cached_input_usd_per_1m": 0.0227805
+   "input_usd_per_1m": 0.060748,
+   "output_usd_per_1m": 0.30374,
+   "cached_input_usd_per_1m": 0.015187
   },
   {
    "id": "claude-haiku-5-5",
    "vendor": "Anthropic",
    "key_groups": [
+    "hemat",
     "premium"
    ],
-   "multiplier": 1.5,
+   "multiplier": 1.0,
    "tags": null,
    "endpoints": [
     "openai"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.0954612,
-   "output_usd_per_1m": 0.477306,
-   "cached_input_usd_per_1m": 0.00954612
+   "input_usd_per_1m": 0.0636408,
+   "output_usd_per_1m": 0.318204,
+   "cached_input_usd_per_1m": 0.00636408
   },
   {
    "id": "claude-opus-4.6",
    "vendor": "Anthropic",
    "key_groups": [
+    "hemat",
     "premium"
    ],
-   "multiplier": 1.5,
+   "multiplier": 1.0,
    "tags": "Vision",
    "endpoints": [
     "anthropic",
@@ -281,17 +293,18 @@
     "openai-response"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.455625,
-   "output_usd_per_1m": 2.27813,
-   "cached_input_usd_per_1m": 0.113906
+   "input_usd_per_1m": 0.30375,
+   "output_usd_per_1m": 1.51875,
+   "cached_input_usd_per_1m": 0.0759375
   },
   {
    "id": "claude-opus-4.7",
    "vendor": "Anthropic",
    "key_groups": [
+    "hemat",
     "premium"
    ],
-   "multiplier": 1.5,
+   "multiplier": 1.0,
    "tags": "Vision",
    "endpoints": [
     "anthropic",
@@ -300,17 +313,18 @@
     "openai-response"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.455625,
-   "output_usd_per_1m": 2.27813,
-   "cached_input_usd_per_1m": 0.113906
+   "input_usd_per_1m": 0.30375,
+   "output_usd_per_1m": 1.51875,
+   "cached_input_usd_per_1m": 0.0759375
   },
   {
    "id": "claude-opus-4.8",
    "vendor": "Anthropic",
    "key_groups": [
+    "hemat",
     "premium"
    ],
-   "multiplier": 1.5,
+   "multiplier": 1.0,
    "tags": "Vision",
    "endpoints": [
     "anthropic",
@@ -319,17 +333,18 @@
     "openai-response"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.455625,
-   "output_usd_per_1m": 2.27813,
-   "cached_input_usd_per_1m": 0.113906
+   "input_usd_per_1m": 0.30375,
+   "output_usd_per_1m": 1.51875,
+   "cached_input_usd_per_1m": 0.0759375
   },
   {
    "id": "claude-opus-5",
    "vendor": "Anthropic",
    "key_groups": [
+    "hemat",
     "premium"
    ],
-   "multiplier": 1.5,
+   "multiplier": 1.0,
    "tags": "Vision",
    "endpoints": [
     "anthropic",
@@ -338,18 +353,19 @@
     "openai-response"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.72,
-   "output_usd_per_1m": 3.6,
-   "cached_input_usd_per_1m": 0.072
+   "input_usd_per_1m": 0.48,
+   "output_usd_per_1m": 2.4,
+   "cached_input_usd_per_1m": 0.048
   },
   {
    "id": "claude-opus-5.5",
    "vendor": "Anthropic",
    "key_groups": [
+    "hemat",
     "premium",
     "pro"
    ],
-   "multiplier": 1.5,
+   "multiplier": 1.0,
    "tags": "Vision",
    "endpoints": [
     "anthropic",
@@ -358,18 +374,19 @@
     "openai-response"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.920594,
-   "output_usd_per_1m": 4.60297,
-   "cached_input_usd_per_1m": 0.0460297
+   "input_usd_per_1m": 0.613729,
+   "output_usd_per_1m": 3.06865,
+   "cached_input_usd_per_1m": 0.0306865
   },
   {
    "id": "claude-sonnet-4.6",
    "vendor": "Anthropic",
    "key_groups": [
+    "hemat",
     "premium",
     "pro"
    ],
-   "multiplier": 1.5,
+   "multiplier": 1.0,
    "tags": "Vision",
    "endpoints": [
     "anthropic",
@@ -378,18 +395,19 @@
     "openai-response"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.447687,
-   "output_usd_per_1m": 2.23843,
-   "cached_input_usd_per_1m": 0.111922
+   "input_usd_per_1m": 0.298458,
+   "output_usd_per_1m": 1.49229,
+   "cached_input_usd_per_1m": 0.0746145
   },
   {
    "id": "claude-sonnet-5",
    "vendor": "Anthropic",
    "key_groups": [
+    "hemat",
     "premium",
     "pro"
    ],
-   "multiplier": 1.5,
+   "multiplier": 1.0,
    "tags": "Vision",
    "endpoints": [
     "anthropic",
@@ -398,26 +416,27 @@
     "openai-response"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.273928,
-   "output_usd_per_1m": 1.36964,
-   "cached_input_usd_per_1m": 0.0273928
+   "input_usd_per_1m": 0.182619,
+   "output_usd_per_1m": 0.913093,
+   "cached_input_usd_per_1m": 0.0182619
   },
   {
    "id": "claude-sonnet-5.5",
    "vendor": "Anthropic",
    "key_groups": [
+    "hemat",
     "premium",
     "pro"
    ],
-   "multiplier": 1.5,
+   "multiplier": 1.0,
    "tags": null,
    "endpoints": [
     "openai"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.1605,
-   "output_usd_per_1m": 0.8025,
-   "cached_input_usd_per_1m": 0.008025
+   "input_usd_per_1m": 0.107,
+   "output_usd_per_1m": 0.535,
+   "cached_input_usd_per_1m": 0.00535
   },
   {
    "id": "command-a-plus",
@@ -485,9 +504,9 @@
     "openai-response"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.04,
-   "output_usd_per_1m": 0.806204,
-   "cached_input_usd_per_1m": 0.0054
+   "input_usd_per_1m": 0.058,
+   "output_usd_per_1m": 1.169,
+   "cached_input_usd_per_1m": 0.00783
   },
   {
    "id": "deepseek-v4-flash-0731",
@@ -539,9 +558,9 @@
     "openai-response"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.699425,
-   "output_usd_per_1m": 3.07006,
-   "cached_input_usd_per_1m": 0.0528304
+   "input_usd_per_1m": 2.23429,
+   "output_usd_per_1m": 6.70286,
+   "cached_input_usd_per_1m": 0.0744755
   },
   {
    "id": "deepseek-v4-pro-0813",
@@ -879,7 +898,8 @@
    "id": "gemini-3.1-flash-lite",
    "vendor": "Google",
    "key_groups": [
-    "default"
+    "default",
+    "hemat"
    ],
    "multiplier": 1.0,
    "tags": null,
@@ -923,9 +943,9 @@
     "openai-response"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.30375,
-   "output_usd_per_1m": 1.51875,
-   "cached_input_usd_per_1m": null
+   "input_usd_per_1m": 0.434445,
+   "output_usd_per_1m": 2.60667,
+   "cached_input_usd_per_1m": 0.2
   },
   {
    "id": "gemini-3.1-pro-preview",
@@ -1006,9 +1026,9 @@
     "openai"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.090574,
-   "output_usd_per_1m": 0.451059,
-   "cached_input_usd_per_1m": 0.0090574
+   "input_usd_per_1m": 0.162917,
+   "output_usd_per_1m": 0.814584,
+   "cached_input_usd_per_1m": 0.0162917
   },
   {
    "id": "gemini-4-argon",
@@ -1061,6 +1081,24 @@
    "input_usd_per_1m": 0.45,
    "output_usd_per_1m": 2.25,
    "cached_input_usd_per_1m": 0.0225
+  },
+  {
+   "id": "gemini-4-neon",
+   "vendor": "Google",
+   "key_groups": [
+    "hemat",
+    "premium",
+    "pro"
+   ],
+   "multiplier": 1.0,
+   "tags": null,
+   "endpoints": [
+    "openai"
+   ],
+   "billing": "tokens",
+   "input_usd_per_1m": 1.0,
+   "output_usd_per_1m": 5.0,
+   "cached_input_usd_per_1m": 0.05
   },
   {
    "id": "gemini-embedding-2-preview",
@@ -1291,7 +1329,9 @@
    "id": "glm-4.7-flash-heretic",
    "vendor": "智谱",
    "key_groups": [
-    "default"
+    "default",
+    "premium",
+    "uncensored"
    ],
    "multiplier": 1.0,
    "tags": null,
@@ -1700,10 +1740,11 @@
    "id": "gpt-5.6-luna",
    "vendor": "OpenAI",
    "key_groups": [
+    "hemat",
     "premium",
     "pro"
    ],
-   "multiplier": 1.5,
+   "multiplier": 1.0,
    "tags": "Vision",
    "endpoints": [
     "anthropic",
@@ -1712,9 +1753,9 @@
     "openai-response"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.05,
-   "output_usd_per_1m": 0.3,
-   "cached_input_usd_per_1m": 0.005
+   "input_usd_per_1m": 0.0333333,
+   "output_usd_per_1m": 0.2,
+   "cached_input_usd_per_1m": 0.00333333
   },
   {
    "id": "gpt-5.6-luna-pro",
@@ -1774,10 +1815,11 @@
    "id": "gpt-5.6-terra",
    "vendor": "OpenAI",
    "key_groups": [
+    "hemat",
     "premium",
     "pro"
    ],
-   "multiplier": 1.5,
+   "multiplier": 1.0,
    "tags": "Vision",
    "endpoints": [
     "anthropic",
@@ -1786,9 +1828,9 @@
     "openai-response"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.228309,
-   "output_usd_per_1m": 1.13956,
-   "cached_input_usd_per_1m": 0.0570773
+   "input_usd_per_1m": 0.152206,
+   "output_usd_per_1m": 0.759706,
+   "cached_input_usd_per_1m": 0.0380515
   },
   {
    "id": "gpt-5.6-terra-pro",
@@ -1811,10 +1853,11 @@
    "id": "gpt-6-astra",
    "vendor": "OpenAI",
    "key_groups": [
+    "hemat",
     "premium",
     "pro"
    ],
-   "multiplier": 1.5,
+   "multiplier": 1.0,
    "tags": "Vision",
    "endpoints": [
     "anthropic",
@@ -1823,9 +1866,9 @@
     "openai-response"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.69,
-   "output_usd_per_1m": 3.45,
-   "cached_input_usd_per_1m": 0.069
+   "input_usd_per_1m": 0.46,
+   "output_usd_per_1m": 2.3,
+   "cached_input_usd_per_1m": 0.046
   },
   {
    "id": "gpt-6-luna",
@@ -1868,10 +1911,11 @@
    "id": "gpt-6-sol",
    "vendor": "OpenAI",
    "key_groups": [
+    "hemat",
     "premium",
     "pro"
    ],
-   "multiplier": 1.5,
+   "multiplier": 1.0,
    "tags": "Vision",
    "endpoints": [
     "anthropic",
@@ -1880,9 +1924,9 @@
     "openai-response"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.1952,
-   "output_usd_per_1m": 0.976,
-   "cached_input_usd_per_1m": 0.01952
+   "input_usd_per_1m": 0.130133,
+   "output_usd_per_1m": 0.650667,
+   "cached_input_usd_per_1m": 0.0130133
   },
   {
    "id": "gpt-6-sol-pro",
@@ -1905,10 +1949,11 @@
    "id": "gpt-6.1-sol",
    "vendor": "OpenAI",
    "key_groups": [
+    "hemat",
     "premium",
     "pro"
    ],
-   "multiplier": 1.5,
+   "multiplier": 1.0,
    "tags": "Vision",
    "endpoints": [
     "anthropic",
@@ -1917,9 +1962,9 @@
     "openai-response"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.370897,
-   "output_usd_per_1m": 1.84095,
-   "cached_input_usd_per_1m": 0.0184095
+   "input_usd_per_1m": 0.247265,
+   "output_usd_per_1m": 1.2273,
+   "cached_input_usd_per_1m": 0.012273
   },
   {
    "id": "gpt-6.1-sol-pro",
@@ -1943,6 +1988,7 @@
    "vendor": "OpenAI",
    "key_groups": [
     "default",
+    "hemat",
     "premium"
    ],
    "multiplier": 1.0,
@@ -1971,6 +2017,42 @@
    "input_usd_per_1m": 2.715,
    "output_usd_per_1m": 13.575,
    "cached_input_usd_per_1m": 0.13575
+  },
+  {
+   "id": "gpt-6.2-astra",
+   "vendor": "OpenAI",
+   "key_groups": [
+    "hemat",
+    "premium",
+    "pro"
+   ],
+   "multiplier": 1.0,
+   "tags": null,
+   "endpoints": [
+    "openai"
+   ],
+   "billing": "tokens",
+   "input_usd_per_1m": 0.46,
+   "output_usd_per_1m": 2.3,
+   "cached_input_usd_per_1m": 0.046
+  },
+  {
+   "id": "gpt-6.2-sol",
+   "vendor": "OpenAI",
+   "key_groups": [
+    "hemat",
+    "premium",
+    "pro"
+   ],
+   "multiplier": 1.0,
+   "tags": null,
+   "endpoints": [
+    "openai"
+   ],
+   "billing": "tokens",
+   "input_usd_per_1m": 0.247265,
+   "output_usd_per_1m": 1.2273,
+   "cached_input_usd_per_1m": 0.012273
   },
   {
    "id": "gpt-image-1",
@@ -2002,7 +2084,7 @@
    ],
    "billing": "per_call",
    "unit": "image",
-   "price_usd": 0.00825
+   "price_usd": 0.0391
   },
   {
    "id": "gpt-image-2.5",
@@ -2034,7 +2116,7 @@
    ],
    "billing": "per_call",
    "unit": "image",
-   "price_usd": 0.00215
+   "price_usd": 0.0391
   },
   {
    "id": "gpt-image-2.5-sunburst",
@@ -2050,7 +2132,7 @@
    ],
    "billing": "per_call",
    "unit": "image",
-   "price_usd": 0.00216
+   "price_usd": 0.0391
   },
   {
    "id": "gpt-image-2.6-flare",
@@ -2067,7 +2149,7 @@
    ],
    "billing": "per_call",
    "unit": "call",
-   "price_usd": 0.0095
+   "price_usd": 0.0391
   },
   {
    "id": "gpt-image-2.6-sunburst",
@@ -2084,7 +2166,7 @@
    ],
    "billing": "per_call",
    "unit": "call",
-   "price_usd": 0.0095
+   "price_usd": 0.0391
   },
   {
    "id": "grok-4.20-0309-reasoning",
@@ -2156,10 +2238,11 @@
    "id": "grok-4.5",
    "vendor": "xAI",
    "key_groups": [
+    "hemat",
     "premium",
     "pro"
    ],
-   "multiplier": 1.5,
+   "multiplier": 1.0,
    "tags": "text-only",
    "endpoints": [
     "anthropic",
@@ -2168,18 +2251,19 @@
     "openai-response"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.0261169,
-   "output_usd_per_1m": 0.130301,
-   "cached_input_usd_per_1m": 0.00652923
+   "input_usd_per_1m": 0.0174113,
+   "output_usd_per_1m": 0.0868671,
+   "cached_input_usd_per_1m": 0.00435282
   },
   {
    "id": "grok-4.6",
    "vendor": "xAI",
    "key_groups": [
+    "hemat",
     "premium",
     "pro"
    ],
-   "multiplier": 1.5,
+   "multiplier": 1.0,
    "tags": "Vision",
    "endpoints": [
     "anthropic",
@@ -2188,18 +2272,19 @@
     "openai-response"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.0510488,
-   "output_usd_per_1m": 0.254689,
-   "cached_input_usd_per_1m": 0.0127622
+   "input_usd_per_1m": 0.0340326,
+   "output_usd_per_1m": 0.169793,
+   "cached_input_usd_per_1m": 0.00850814
   },
   {
    "id": "grok-4.7",
    "vendor": "xAI",
    "key_groups": [
+    "hemat",
     "premium",
     "pro"
    ],
-   "multiplier": 1.5,
+   "multiplier": 1.0,
    "tags": "Vision",
    "endpoints": [
     "anthropic",
@@ -2208,9 +2293,9 @@
     "openai-response"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.0669453,
-   "output_usd_per_1m": 0.200836,
-   "cached_input_usd_per_1m": 0.0163281
+   "input_usd_per_1m": 0.0446302,
+   "output_usd_per_1m": 0.133891,
+   "cached_input_usd_per_1m": 0.0108854
   },
   {
    "id": "grok-4.7-build-fast",
@@ -2495,9 +2580,9 @@
     "openai-response"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.856049,
-   "output_usd_per_1m": 4.28024,
-   "cached_input_usd_per_1m": 0.0856049
+   "input_usd_per_1m": 2.60667,
+   "output_usd_per_1m": 13.0333,
+   "cached_input_usd_per_1m": 0.260667
   },
   {
    "id": "kimi-k3-fast-api",
@@ -2528,9 +2613,9 @@
     "openai"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.432812,
-   "output_usd_per_1m": 2.15107,
-   "cached_input_usd_per_1m": 0.0432812
+   "input_usd_per_1m": 1.61365,
+   "output_usd_per_1m": 8.44064,
+   "cached_input_usd_per_1m": 0.161365
   },
   {
    "id": "kling-2.6",
@@ -3250,7 +3335,7 @@
    ],
    "billing": "per_call",
    "unit": "image",
-   "price_usd": 0.0231
+   "price_usd": 0.05865
   },
   {
    "id": "nano-banana-2.1",
@@ -3266,7 +3351,7 @@
    ],
    "billing": "per_call",
    "unit": "image",
-   "price_usd": 0.028875
+   "price_usd": 0.05865
   },
   {
    "id": "nano-banana-pro",
