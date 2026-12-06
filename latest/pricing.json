@@ -937,10 +937,7 @@
    "multiplier": 1.5,
    "tags": "Vision",
    "endpoints": [
-    "anthropic",
-    "gemini",
-    "openai",
-    "openai-response"
+    "openai"
    ],
    "billing": "tokens",
    "input_usd_per_1m": 0.434445,
@@ -1465,25 +1462,6 @@
    "cached_input_usd_per_1m": 1.0136
   },
   {
-   "id": "glm-5v-turbo",
-   "vendor": "Zhipu AI",
-   "key_groups": [
-    "default"
-   ],
-   "multiplier": 1.0,
-   "tags": "Vision",
-   "endpoints": [
-    "anthropic",
-    "gemini",
-    "openai",
-    "openai-response"
-   ],
-   "billing": "tokens",
-   "input_usd_per_1m": 0.06375,
-   "output_usd_per_1m": 0.240625,
-   "cached_input_usd_per_1m": 0.0159375
-  },
-  {
    "id": "google-imagen-4",
    "vendor": "Google",
    "key_groups": [
@@ -1606,10 +1584,7 @@
    "multiplier": 1.5,
    "tags": "Vision",
    "endpoints": [
-    "anthropic",
-    "gemini",
-    "openai",
-    "openai-response"
+    "openai"
    ],
    "billing": "tokens",
    "input_usd_per_1m": 0.359537,
@@ -2409,44 +2384,6 @@
    "price_usd": 1.2012
   },
   {
-   "id": "hy4-preview",
-   "vendor": "Tencent Hunyuan",
-   "key_groups": [
-    "free"
-   ],
-   "multiplier": 1.0,
-   "tags": null,
-   "endpoints": [
-    "anthropic",
-    "gemini",
-    "openai",
-    "openai-response"
-   ],
-   "billing": "tokens",
-   "input_usd_per_1m": 0.02,
-   "output_usd_per_1m": 0.02,
-   "cached_input_usd_per_1m": 0.005
-  },
-  {
-   "id": "hy4-preview-f",
-   "vendor": "Tencent Hunyuan",
-   "key_groups": [
-    "free"
-   ],
-   "multiplier": 1.0,
-   "tags": null,
-   "endpoints": [
-    "anthropic",
-    "gemini",
-    "openai",
-    "openai-response"
-   ],
-   "billing": "tokens",
-   "input_usd_per_1m": 0.02,
-   "output_usd_per_1m": 0.02,
-   "cached_input_usd_per_1m": 0.005
-  },
-  {
    "id": "ideogram-4",
    "vendor": "Ideogram",
    "key_groups": [
@@ -2529,25 +2466,6 @@
    "input_usd_per_1m": 1.629,
    "output_usd_per_1m": 6.78755,
    "cached_input_usd_per_1m": 0.40725
-  },
-  {
-   "id": "kimi-k2.7",
-   "vendor": "Moonshot AI",
-   "key_groups": [
-    "default"
-   ],
-   "multiplier": 1.0,
-   "tags": "Vision",
-   "endpoints": [
-    "anthropic",
-    "gemini",
-    "openai",
-    "openai-response"
-   ],
-   "billing": "tokens",
-   "input_usd_per_1m": 1.35375,
-   "output_usd_per_1m": 5.62875,
-   "cached_input_usd_per_1m": 0.338438
   },
   {
    "id": "kimi-k2.8",
