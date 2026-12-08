@@ -281,8 +281,7 @@
    "id": "claude-opus-4.6",
    "vendor": "Anthropic",
    "key_groups": [
-    "hemat",
-    "premium"
+    "hemat"
    ],
    "multiplier": 1.0,
    "tags": "Vision",
@@ -714,25 +713,6 @@
    "billing": "per_call",
    "unit": "image",
    "price_usd": 0.119
-  },
-  {
-   "id": "edge-tts",
-   "vendor": "Microsoft",
-   "key_groups": [
-    "default",
-    "free",
-    "premium"
-   ],
-   "multiplier": 1.0,
-   "tags": "TTS",
-   "endpoints": [
-    "openai",
-    "openai-audio"
-   ],
-   "billing": "characters",
-   "input_usd_per_1m": 1.0,
-   "output_usd_per_1m": 1.0,
-   "cached_input_usd_per_1m": null
   },
   {
    "id": "ember-1",
@@ -2466,6 +2446,26 @@
    "input_usd_per_1m": 1.629,
    "output_usd_per_1m": 6.78755,
    "cached_input_usd_per_1m": 0.40725
+  },
+  {
+   "id": "kimi-k2.5",
+   "vendor": "Moonshot AI",
+   "key_groups": [
+    "default",
+    "premium"
+   ],
+   "multiplier": 1.0,
+   "tags": "Vision",
+   "endpoints": [
+    "anthropic",
+    "gemini",
+    "openai",
+    "openai-response"
+   ],
+   "billing": "tokens",
+   "input_usd_per_1m": 0.14625,
+   "output_usd_per_1m": 0.76875,
+   "cached_input_usd_per_1m": 0.0365625
   },
   {
    "id": "kimi-k2.8",
