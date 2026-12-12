@@ -1,5 +1,7 @@
 # AI API usage data, Indonesia (Ezkielyna)
 
+[![Powered by Ezkielyna API](https://ezkielyna.store/badge/powered-by-ezkielyna.svg)](https://ezkielyna.store/)
+
 Daily open dataset of **which AI models developers call through Ezkielyna**, an independent AI API gateway used mostly by Indonesian developers: weekly usage ranking, per-model reliability and latency, and list prices. Updated every day by GitHub Actions from public JSON files. License **CC BY 4.0**.
 
 > 🇮🇩 Bahasa Indonesia: lihat [bagian di bawah](#bahasa-indonesia).
