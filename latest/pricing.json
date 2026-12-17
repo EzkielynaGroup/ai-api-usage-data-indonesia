@@ -5,19 +5,19 @@
  "price_rule": "tokens: input = model_ratio x $2 per 1M, output = input x completion_ratio; per_call: model_price; both x the lowest public key-group multiplier the model is in. characters = per 1M input characters (speech). audio_minutes: billed by audio length, the per-1M figure is the raw rate.",
  "groups": {
   "default": {
-   "label": "Standard 1x (DeepSeek, GLM, Kimi K2, MiniMax, Qwen, MiMo, Hy4 — tanpa Claude/GPT)",
+   "label": "Standard 1x (DeepSeek, GLM, Kimi K2, MiniMax, Qwen, MiMo, Hy4; no Claude/GPT)",
    "multiplier": 1.0
   },
   "free": {
-   "label": "Ringan 1x (hy3, hy4-preview, hy4-preview-f, edge-tts)",
+   "label": "Lite 1x (hy3, hy4-preview, hy4-preview-f, edge-tts)",
    "multiplier": 1.0
   },
   "hemat": {
-   "label": "Hemat 1x · harga termurah · Claude Opus/Sonnet/Haiku, GPT 6.x/Luna, Grok, Gemini Flash Lite · jalur alternatif (Claude bukan jalur resmi; kualitas penuh: pilih Premium)",
+   "label": "Hemat 1x · lower price · Claude Opus/Sonnet/Haiku, GPT 6.x/Luna, Grok, Gemini Flash Lite · alternative route (not the official Claude route; for full quality pick Premium)",
    "multiplier": 1.0
   },
   "media": {
-   "label": "Media 1x (gambar & video: GPT Image, Nano Banana, Flux, Imagen, Seedance, Kling, Veo, Wan, Sora, Vidu)",
+   "label": "Media 1x (image & video: GPT Image, Nano Banana, Flux, Imagen, Seedance, Kling, Veo, Wan, Sora, Vidu)",
    "multiplier": 1.0
   },
   "premium": {
@@ -25,11 +25,11 @@
    "multiplier": 1.5
   },
   "pro": {
-   "label": "Pro 3x (Claude & GPT jalur cadangan — dipakai saat jalur utama penuh)",
+   "label": "Pro 3x (backup route for Claude & GPT, used when the main route is full)",
    "multiplier": 3.0
   },
   "uncensored": {
-   "label": "Uncensored 1x · model tanpa sensor / abliterated (DeepSeek, GLM, Kimi, Qwen, Gemma, Venice) · ⚠️ Risiko penggunaan & isi jawaban sepenuhnya tanggung jawab pengguna.",
+   "label": "Uncensored 1x · uncensored / abliterated models (DeepSeek, GLM, Kimi, Qwen, Gemma, Venice) · ⚠️ You are fully responsible for how you use it and for the output.",
    "multiplier": 1.0
   }
  },
