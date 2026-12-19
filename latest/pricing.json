@@ -595,9 +595,9 @@
     "openai-response"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.0233945,
-   "output_usd_per_1m": 0.20888,
-   "cached_input_usd_per_1m": 0.00315826
+   "input_usd_per_1m": 0.046789,
+   "output_usd_per_1m": 0.41776,
+   "cached_input_usd_per_1m": 0.00631651
   },
   {
    "id": "deepseek-v4.1-flash-1017",
@@ -614,9 +614,9 @@
     "openai-response"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.0233945,
-   "output_usd_per_1m": 0.337781,
-   "cached_input_usd_per_1m": 0.00322014
+   "input_usd_per_1m": 0.046789,
+   "output_usd_per_1m": 0.675563,
+   "cached_input_usd_per_1m": 0.00644027
   },
   {
    "id": "deepseek-v4.1-flash-1214",
