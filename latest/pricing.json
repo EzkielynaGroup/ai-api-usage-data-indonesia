@@ -382,8 +382,7 @@
    "vendor": "Anthropic",
    "key_groups": [
     "hemat",
-    "premium",
-    "pro"
+    "premium"
    ],
    "multiplier": 1.0,
    "tags": "Vision",
@@ -584,7 +583,8 @@
    "id": "deepseek-v4.1-flash",
    "vendor": "DeepSeek",
    "key_groups": [
-    "default"
+    "default",
+    "premium"
    ],
    "multiplier": 1.0,
    "tags": "Vision",
@@ -603,7 +603,8 @@
    "id": "deepseek-v4.1-flash-1017",
    "vendor": "DeepSeek",
    "key_groups": [
-    "default"
+    "default",
+    "premium"
    ],
    "multiplier": 1.0,
    "tags": "Vision",
@@ -1423,7 +1424,8 @@
    "id": "glm-5.3-flash",
    "vendor": "Zhipu AI",
    "key_groups": [
-    "default"
+    "default",
+    "premium"
    ],
    "multiplier": 1.0,
    "tags": "Vision",
