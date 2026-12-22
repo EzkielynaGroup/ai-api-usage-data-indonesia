@@ -17,7 +17,7 @@
    "multiplier": 1.0
   },
   "media": {
-   "label": "Media 1x (image & video: GPT Image, Nano Banana, Flux, Imagen, Seedance, Kling, Veo, Wan, Sora, Vidu)",
+   "label": "Media 1x (image & video: GPT Image, Nano Banana, Flux, Imagen, Seedance, Kling, Veo, Wan, Vidu)",
    "multiplier": 1.0
   },
   "premium": {
@@ -1556,40 +1556,6 @@
    "cached_input_usd_per_1m": 0.17712
   },
   {
-   "id": "gpt-5-mini",
-   "vendor": "OpenAI",
-   "key_groups": [
-    "premium",
-    "pro"
-   ],
-   "multiplier": 1.5,
-   "tags": null,
-   "endpoints": [
-    "openai"
-   ],
-   "billing": "tokens",
-   "input_usd_per_1m": 0.67875,
-   "output_usd_per_1m": 5.43,
-   "cached_input_usd_per_1m": 0.067875
-  },
-  {
-   "id": "gpt-5-nano",
-   "vendor": "OpenAI",
-   "key_groups": [
-    "premium",
-    "pro"
-   ],
-   "multiplier": 1.5,
-   "tags": null,
-   "endpoints": [
-    "openai"
-   ],
-   "billing": "tokens",
-   "input_usd_per_1m": 0.13575,
-   "output_usd_per_1m": 1.086,
-   "cached_input_usd_per_1m": 0.013575
-  },
-  {
    "id": "gpt-5.2",
    "vendor": "OpenAI",
    "key_groups": [
@@ -1604,22 +1570,6 @@
    "input_usd_per_1m": 4.5144,
    "output_usd_per_1m": 36.1152,
    "cached_input_usd_per_1m": 0.90288
-  },
-  {
-   "id": "gpt-5.2-chat-latest",
-   "vendor": "OpenAI",
-   "key_groups": [
-    "premium"
-   ],
-   "multiplier": 1.5,
-   "tags": null,
-   "endpoints": [
-    "openai"
-   ],
-   "billing": "tokens",
-   "input_usd_per_1m": 2.88,
-   "output_usd_per_1m": 23.04,
-   "cached_input_usd_per_1m": 0.288
   },
   {
    "id": "gpt-5.3-codex",
@@ -2058,22 +2008,6 @@
    "input_usd_per_1m": 0.473333,
    "output_usd_per_1m": 2.3,
    "cached_input_usd_per_1m": 0.046
-  },
-  {
-   "id": "gpt-image-1",
-   "vendor": "OpenAI",
-   "key_groups": [
-    "media"
-   ],
-   "multiplier": 1.0,
-   "tags": "Image",
-   "endpoints": [
-    "image-generation",
-    "openai"
-   ],
-   "billing": "per_call",
-   "unit": "image",
-   "price_usd": 0.0732
   },
   {
    "id": "gpt-image-2",
@@ -4093,22 +4027,6 @@
    "billing": "per_call",
    "unit": "call",
    "price_usd": 0.24073
-  },
-  {
-   "id": "sora-2",
-   "vendor": "OpenAI",
-   "key_groups": [
-    "media"
-   ],
-   "multiplier": 1.0,
-   "tags": "Video",
-   "endpoints": [
-    "openai",
-    "openai-video"
-   ],
-   "billing": "per_call",
-   "unit": "request",
-   "price_usd": 0.45
   },
   {
    "id": "step-5-preview",
