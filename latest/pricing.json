@@ -357,6 +357,24 @@
    "cached_input_usd_per_1m": 0.048
   },
   {
+   "id": "claude-opus-5-6",
+   "vendor": "Anthropic",
+   "key_groups": [
+    "hemat",
+    "premium",
+    "pro"
+   ],
+   "multiplier": 1.0,
+   "tags": null,
+   "endpoints": [
+    "openai"
+   ],
+   "billing": "tokens",
+   "input_usd_per_1m": 4.1038,
+   "output_usd_per_1m": 20.519,
+   "cached_input_usd_per_1m": null
+  },
+  {
    "id": "claude-opus-5.5",
    "vendor": "Anthropic",
    "key_groups": [
@@ -417,6 +435,24 @@
    "input_usd_per_1m": 0.182619,
    "output_usd_per_1m": 0.913093,
    "cached_input_usd_per_1m": 0.0182619
+  },
+  {
+   "id": "claude-sonnet-5-6",
+   "vendor": "Anthropic",
+   "key_groups": [
+    "hemat",
+    "premium",
+    "pro"
+   ],
+   "multiplier": 1.0,
+   "tags": null,
+   "endpoints": [
+    "openai"
+   ],
+   "billing": "tokens",
+   "input_usd_per_1m": 4.1038,
+   "output_usd_per_1m": 20.519,
+   "cached_input_usd_per_1m": null
   },
   {
    "id": "claude-sonnet-5.5",
