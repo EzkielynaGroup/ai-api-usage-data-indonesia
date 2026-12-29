@@ -25,7 +25,7 @@
    "multiplier": 1.5
   },
   "pro": {
-   "label": "Pro 3x (backup route for Claude & GPT, used when the main route is full)",
+   "label": "Pro 3x (Claude Opus 5.5 on a dedicated Claude route, never swapped for another model; also other Claude, GPT & Grok)",
    "multiplier": 3.0
   },
   "uncensored": {
@@ -370,9 +370,9 @@
     "openai"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 4.1038,
-   "output_usd_per_1m": 20.519,
-   "cached_input_usd_per_1m": null
+   "input_usd_per_1m": 0.613729,
+   "output_usd_per_1m": 3.06865,
+   "cached_input_usd_per_1m": 0.0306865
   },
   {
    "id": "claude-opus-5.5",
@@ -450,9 +450,9 @@
     "openai"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 4.1038,
-   "output_usd_per_1m": 20.519,
-   "cached_input_usd_per_1m": null
+   "input_usd_per_1m": 0.107,
+   "output_usd_per_1m": 0.535,
+   "cached_input_usd_per_1m": 0.00535
   },
   {
    "id": "claude-sonnet-5.5",
