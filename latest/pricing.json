@@ -185,204 +185,63 @@
    "cached_input_usd_per_1m": 0.0723819
   },
   {
-   "id": "claude-fable-5",
-   "vendor": "Anthropic",
-   "key_groups": [
-    "premium"
-   ],
-   "multiplier": 1.5,
-   "tags": "Vision",
-   "endpoints": [
-    "anthropic",
-    "gemini",
-    "openai",
-    "openai-response"
-   ],
-   "billing": "tokens",
-   "input_usd_per_1m": 3.47556,
-   "output_usd_per_1m": 17.3778,
-   "cached_input_usd_per_1m": 0.347556
-  },
-  {
-   "id": "claude-fable-5.1",
-   "vendor": "Anthropic",
-   "key_groups": [
-    "premium"
-   ],
-   "multiplier": 1.5,
-   "tags": "Vision",
-   "endpoints": [
-    "anthropic",
-    "gemini",
-    "openai",
-    "openai-response"
-   ],
-   "billing": "tokens",
-   "input_usd_per_1m": 3.47556,
-   "output_usd_per_1m": 17.3778,
-   "cached_input_usd_per_1m": 0.227812
-  },
-  {
    "id": "claude-fable-5.2",
    "vendor": "Anthropic",
    "key_groups": [
-    "hemat",
     "premium",
     "pro"
    ],
-   "multiplier": 1.0,
+   "multiplier": 1.5,
    "tags": null,
    "endpoints": [
     "openai"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 4.344,
-   "output_usd_per_1m": 21.72,
-   "cached_input_usd_per_1m": 0.4344
-  },
-  {
-   "id": "claude-haiku-4.5",
-   "vendor": "Anthropic",
-   "key_groups": [
-    "hemat",
-    "premium"
-   ],
-   "multiplier": 1.0,
-   "tags": "Vision",
-   "endpoints": [
-    "anthropic",
-    "gemini",
-    "openai",
-    "openai-response"
-   ],
-   "billing": "tokens",
-   "input_usd_per_1m": 0.060748,
-   "output_usd_per_1m": 0.30374,
-   "cached_input_usd_per_1m": 0.015187
+   "input_usd_per_1m": 6.516,
+   "output_usd_per_1m": 32.58,
+   "cached_input_usd_per_1m": 0.6516
   },
   {
    "id": "claude-haiku-5-5",
    "vendor": "Anthropic",
    "key_groups": [
-    "hemat",
     "premium"
    ],
-   "multiplier": 1.0,
+   "multiplier": 1.5,
    "tags": null,
    "endpoints": [
     "openai"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.0636408,
-   "output_usd_per_1m": 0.318204,
-   "cached_input_usd_per_1m": 0.00636408
-  },
-  {
-   "id": "claude-opus-4.6",
-   "vendor": "Anthropic",
-   "key_groups": [
-    "hemat"
-   ],
-   "multiplier": 1.0,
-   "tags": "Vision",
-   "endpoints": [
-    "anthropic",
-    "gemini",
-    "openai",
-    "openai-response"
-   ],
-   "billing": "tokens",
-   "input_usd_per_1m": 0.30375,
-   "output_usd_per_1m": 1.51875,
-   "cached_input_usd_per_1m": 0.0759375
-  },
-  {
-   "id": "claude-opus-4.7",
-   "vendor": "Anthropic",
-   "key_groups": [
-    "hemat",
-    "premium"
-   ],
-   "multiplier": 1.0,
-   "tags": "Vision",
-   "endpoints": [
-    "anthropic",
-    "gemini",
-    "openai",
-    "openai-response"
-   ],
-   "billing": "tokens",
-   "input_usd_per_1m": 0.305083,
-   "output_usd_per_1m": 1.52542,
-   "cached_input_usd_per_1m": 0.0759375
-  },
-  {
-   "id": "claude-opus-4.8",
-   "vendor": "Anthropic",
-   "key_groups": [
-    "hemat",
-    "premium"
-   ],
-   "multiplier": 1.0,
-   "tags": "Vision",
-   "endpoints": [
-    "anthropic",
-    "gemini",
-    "openai",
-    "openai-response"
-   ],
-   "billing": "tokens",
-   "input_usd_per_1m": 0.306417,
-   "output_usd_per_1m": 1.53208,
-   "cached_input_usd_per_1m": 0.0759375
-  },
-  {
-   "id": "claude-opus-5",
-   "vendor": "Anthropic",
-   "key_groups": [
-    "hemat",
-    "premium"
-   ],
-   "multiplier": 1.0,
-   "tags": "Vision",
-   "endpoints": [
-    "anthropic",
-    "gemini",
-    "openai",
-    "openai-response"
-   ],
-   "billing": "tokens",
-   "input_usd_per_1m": 0.48,
-   "output_usd_per_1m": 2.4,
-   "cached_input_usd_per_1m": 0.048
+   "input_usd_per_1m": 0.0954612,
+   "output_usd_per_1m": 0.477306,
+   "cached_input_usd_per_1m": 0.00954612
   },
   {
    "id": "claude-opus-5-6",
    "vendor": "Anthropic",
    "key_groups": [
-    "hemat",
     "premium",
     "pro"
    ],
-   "multiplier": 1.0,
+   "multiplier": 1.5,
    "tags": null,
    "endpoints": [
     "openai"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.613729,
-   "output_usd_per_1m": 3.06865,
-   "cached_input_usd_per_1m": 0.0306865
+   "input_usd_per_1m": 1.08,
+   "output_usd_per_1m": 5.4,
+   "cached_input_usd_per_1m": 0.054
   },
   {
    "id": "claude-opus-5.5",
    "vendor": "Anthropic",
    "key_groups": [
-    "hemat",
     "premium",
     "pro"
    ],
-   "multiplier": 1.0,
+   "multiplier": 1.5,
    "tags": "Vision",
    "endpoints": [
     "anthropic",
@@ -391,39 +250,18 @@
     "openai-response"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.613729,
-   "output_usd_per_1m": 3.06865,
-   "cached_input_usd_per_1m": 0.0306865
-  },
-  {
-   "id": "claude-sonnet-4.6",
-   "vendor": "Anthropic",
-   "key_groups": [
-    "hemat",
-    "premium"
-   ],
-   "multiplier": 1.0,
-   "tags": "Vision",
-   "endpoints": [
-    "anthropic",
-    "gemini",
-    "openai",
-    "openai-response"
-   ],
-   "billing": "tokens",
-   "input_usd_per_1m": 0.298458,
-   "output_usd_per_1m": 1.49229,
-   "cached_input_usd_per_1m": 0.0746145
+   "input_usd_per_1m": 1.08,
+   "output_usd_per_1m": 5.4,
+   "cached_input_usd_per_1m": 0.054
   },
   {
    "id": "claude-sonnet-5",
    "vendor": "Anthropic",
    "key_groups": [
-    "hemat",
     "premium",
     "pro"
    ],
-   "multiplier": 1.0,
+   "multiplier": 1.5,
    "tags": "Vision",
    "endpoints": [
     "anthropic",
@@ -432,45 +270,43 @@
     "openai-response"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.182619,
-   "output_usd_per_1m": 0.913093,
-   "cached_input_usd_per_1m": 0.0182619
+   "input_usd_per_1m": 0.273928,
+   "output_usd_per_1m": 1.36964,
+   "cached_input_usd_per_1m": 0.0273928
   },
   {
    "id": "claude-sonnet-5-6",
    "vendor": "Anthropic",
    "key_groups": [
-    "hemat",
     "premium",
     "pro"
    ],
-   "multiplier": 1.0,
+   "multiplier": 1.5,
    "tags": null,
    "endpoints": [
     "openai"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.107,
-   "output_usd_per_1m": 0.535,
-   "cached_input_usd_per_1m": 0.00535
+   "input_usd_per_1m": 0.6,
+   "output_usd_per_1m": 3.0,
+   "cached_input_usd_per_1m": 0.03
   },
   {
    "id": "claude-sonnet-5.5",
    "vendor": "Anthropic",
    "key_groups": [
-    "hemat",
     "premium",
     "pro"
    ],
-   "multiplier": 1.0,
+   "multiplier": 1.5,
    "tags": null,
    "endpoints": [
     "openai"
    ],
    "billing": "tokens",
-   "input_usd_per_1m": 0.107,
-   "output_usd_per_1m": 0.535,
-   "cached_input_usd_per_1m": 0.00535
+   "input_usd_per_1m": 0.6,
+   "output_usd_per_1m": 3.0,
+   "cached_input_usd_per_1m": 0.03
   },
   {
    "id": "command-a-plus",
